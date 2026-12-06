@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "III",
+    "IEI",
+    "III"
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_block"
+    },
+    "E": {
+      "item": "ben10:omnitrix"
+    }
+  },
+  "result": {
+    "id": "ben10:omnitrix_pedestal",
+    "count": 1
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "ben10",
+  "version": "${version}",
+  "name": "Omnitrix Mod",
+  "description": "Omnitrix: transform into aliens with unique effects and abilities.",
+  "authors": [
+    "You"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.ben10.BenTenMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

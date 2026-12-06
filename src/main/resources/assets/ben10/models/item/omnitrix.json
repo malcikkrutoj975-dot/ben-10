@@ -1,0 +1,38 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "ben10:item/omnitrix_green"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1
+      },
+      "model": "ben10:item/omnitrix_heatblast"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2
+      },
+      "model": "ben10:item/omnitrix_fourarms"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3
+      },
+      "model": "ben10:item/omnitrix_xlr8"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4
+      },
+      "model": "ben10:item/omnitrix_diamondhead"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5
+      },
+      "model": "ben10:item/omnitrix_ghostfreak"
+    }
+  ]
+}
